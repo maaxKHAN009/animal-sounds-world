@@ -1,0 +1,5 @@
+{
+  "name": "Animal Sounds World",
+  "description": "A multiplayer game where users can explore a map, add animals using AI image recognition, and record sounds for them.",
+  "requestFramePermissions": ["camera", "microphone"]
+}
